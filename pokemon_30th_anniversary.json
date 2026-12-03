@@ -2380,13 +2380,13 @@
     "Antal": 1
   },
   {
-    "Äger": false,
+    "Äger": true,
     "Namn": "Uxie",
     "Setnr.": "CC #43",
     "Symbol": "🔴🟡 ★C",
     "Sällsynthet": "Classic Collection",
-    "Köpt för (EUR)": 0.0,
-    "Köpt för (SEK)": 0.0,
+    "Köpt för (EUR)": 5.36,
+    "Köpt för (SEK)": 60.0,
     "Värde (EUR)": 0.0,
     "Värde (SEK)": 0.0,
     "Google Sök": "https://www.google.com/search?q=uxie%20%2830C%20CC%20%2343%29%20cardmarket",
