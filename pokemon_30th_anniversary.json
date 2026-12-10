@@ -1288,7 +1288,7 @@
     "Antal": 1
   },
   {
-    "Äger": false,
+    "Äger": true,
     "Namn": "Murkrow",
     "Setnr.": "093/128",
     "Symbol": "🔴 •",
